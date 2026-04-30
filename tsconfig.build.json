@@ -4,8 +4,16 @@
     "noEmit": false,
     "outDir": "dist",
     "declaration": true,
-    "noImplicitAny": false
+    "noImplicitAny": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false
   },
-  "include": ["src/**/*.ts"],
-  "exclude": ["src/**/*.test.ts", "src/test-preload.ts", "src/bench-*.ts"]
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*.test.ts",
+    "src/test-preload.ts",
+    "src/bench-*.ts"
+  ]
 }
